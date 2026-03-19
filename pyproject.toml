@@ -26,4 +26,4 @@ VD-even = "VD_games.scripts.VD_even:main"
 VD-calc = "VD_games.scripts.VD_calc:main"
 VD-gcd = "VD_games.scripts.VD_gcd:main"
 VD-progression = "VD_games.games.VD_progression:main"
-
+VD-prime = "VD_games.games.vd_prime:main"
